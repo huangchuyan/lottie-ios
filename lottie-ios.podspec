@@ -32,7 +32,9 @@ Lottie enables designers to create and ship beautiful animations without an engi
   s.ios.exclude_files = 'Sources/Public/MacOS/**/*'
   s.tvos.exclude_files = 'Sources/Public/MacOS/**/*'
   s.osx.exclude_files = 'Sources/Public/iOS/**/*'
-
+  s.resource_bundles = {
+    "lottie-ios" => 'Sources/Resources/PrivacyInfo.xcprivacy'
+  }
   s.ios.frameworks = ['UIKit', 'CoreGraphics', 'QuartzCore']
   s.tvos.frameworks = ['UIKit', 'CoreGraphics', 'QuartzCore']
   s.osx.frameworks = ['AppKit', 'CoreGraphics', 'QuartzCore']
